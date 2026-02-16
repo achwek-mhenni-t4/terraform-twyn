@@ -1,0 +1,11 @@
+output "vpc_id" {
+  value = module.network.vpc_id
+}
+
+output "vpc_cidr" {
+  value = module.network.vpc_cidr
+}
+
+output "subnet_ids" {
+  value = module.network.subnet_ids
+}
